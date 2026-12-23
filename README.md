@@ -1,4 +1,4 @@
-<!-- dc:last-synced: 2026-08-26 -->
+<!-- dc:last-synced: 2026-12-23 -->
 # dcad
 
 Text to CAD from your terminal. Connect an LLM API key, pick a working folder, and describe
